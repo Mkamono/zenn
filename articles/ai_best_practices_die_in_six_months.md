@@ -3,7 +3,7 @@ title: "AI活用のベストプラクティスは半年で死ぬ"
 emoji: "🪦"
 type: "idea"
 topics: ["ai", "claudecode", "sre", "llm", "開発生産性"]
-published: false
+published: true
 ---
 
 積み上げたAI活用のやり方が、モデルの進化であっさり足枷になることがある。
@@ -43,9 +43,6 @@ https://code.visualstudio.com/docs/copilot/ai-powered-suggestions
 
 - コマンドを一つ一つ精査して実行させる
 - Plan と Act を使い分ける
-
-![Cline が VS Code 上でタスクを進める様子](https://github.com/cline/cline/raw/main/assets/docs/demo.gif)
-*出典: Cline 公式リポジトリ(GitHub)README の動作デモ*
 
 https://github.com/cline/cline
 
@@ -140,7 +137,7 @@ flowchart TB
 
 > あなたがこのプロダクトの品質を、コードから事業KPIまで自律的に改善するとしたら、次に渡すべき「環境」と「権限」は何ですか？
 
-案外、次に自分たちが手を入れるべき場所がはっきり見えてくるはずだ。
+案外、次に自分たちが手を入れるべき場所がはっきり見えてくるかもしれない。
 
 登壇で使ったスライドも置いておく。
 
