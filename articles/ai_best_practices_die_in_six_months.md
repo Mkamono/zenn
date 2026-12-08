@@ -10,7 +10,7 @@ published: false
 
 ---
 
-3-shake Advent Calendar 2026 の12月6日の記事だ。
+3-shake Advent Calendar 2026 の6日目の記事として書いた。
 
 https://qiita.com/advent-calendar/2026/3-shake
 
