@@ -3,7 +3,8 @@ title: "AI活用のベストプラクティスは半年で死ぬ"
 emoji: "🪦"
 type: "idea"
 topics: ["ai", "claudecode", "sre", "llm", "開発生産性"]
-published: false
+published: true
+published_at: "2026-12-09 00:00"
 ---
 
 積み上げたAI活用のやり方がモデルの進化であっさり足枷になることがある。
