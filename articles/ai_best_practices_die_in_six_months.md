@@ -20,18 +20,20 @@ https://hacobell.connpass.com/event/410654/
 
 ## Tab補完時代のベストプラクティス
 
-2022年ごろ、我々はtabキーを押してプログラミングをしていた。当時はこんなやり方が当たり前だった。
+2022年ごろ、我々はtabキーを押してプログラミングをしていた。灰色の候補が良ければtab、違えば打ち続ける。補完が見ているのはカーソルの周りと開いているファイルくらいなので、人間が材料を置いてやる必要があった。
 
-- コメントを先に書いておく
+当時のベストプラクティスはこの3つだ。
+
+- 先にコメントで何を書くかを書いておく
 - 関連ファイルを VS Code で開いておく
-- 生成されたコードを逐一レビューする
+- tabを押す前に、出てきたコードを1行ずつ読む
 
 ![コメントを先に書くと、Copilot が続きのコードを提案する](https://code.visualstudio.com/assets/docs/editing/inline-suggestions/ts-suggest-code-comment.png)
 *出典: Visual Studio Code ドキュメント「Inline suggestions from GitHub Copilot in VS Code」*
 
 https://code.visualstudio.com/docs/copilot/ai-powered-suggestions
 
-今はコメントを先に書く代わりに、`CLAUDE.md` などのドキュメントを整え、機能単位で擦り合わせてからプロンプトを投げる。関連ファイルを開いておかなくても、エージェントが自分で `grep` や `read` で探索してくれる。生成されたコードも1行ずつ追わず、機能や PR の単位でレビューするようになった。
+どのベストプラクティスも、AIの見える範囲の狭さと精度の低さを人間が補うためのものだった。今は前提を `CLAUDE.md` などのドキュメントで渡し、関連ファイルはエージェントが自分で `grep` や `read` で探す。レビューも1行ずつではなく、機能や PR の単位でやっている。
 
 ## Cline時代のベストプラクティス
 
