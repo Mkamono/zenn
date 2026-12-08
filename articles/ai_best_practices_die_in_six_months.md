@@ -10,7 +10,7 @@ published: false
 
 ---
 
-この記事は 3-shake Advent Calendar 2026 の6日目の記事です。
+この記事は 3-shake Advent Calendar 2026 シリーズ2 の9日目の記事です。
 
 https://qiita.com/advent-calendar/2026/3-shake
 
